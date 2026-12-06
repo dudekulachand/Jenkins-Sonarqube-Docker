@@ -3,3 +3,6 @@ iam doing my personal test jenkins
 systemctl status jenkins
 systemctl start jenkins
 yum install java-21-amazon-corretto -y
+yum installm jenkins
+systemctl start jenkins
+systemctl status jenkins
