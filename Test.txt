@@ -6,3 +6,5 @@ yum install java-21-amazon-corretto -y
 yum installm jenkins
 systemctl start jenkins
 systemctl status jenkins
+ hjvkjj m jk 
+
